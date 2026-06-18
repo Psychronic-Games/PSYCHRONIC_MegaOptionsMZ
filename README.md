@@ -29,21 +29,6 @@ This plugin expands the Options Menu into a more elegant looking menu with categ
 - OptionsWindowWidth: Width of the options window (0 = auto)
 - StatusWidth: Width of the status column in options window
 - VolumeOffset: Amount volume changes per button press (1=1%, 5=5%, 10=10%, 20=20%)
-- Name: Name of the category (supports text codes)
-- HelpDesc: Help text shown when category is highlighted
-- OptionsList: List of options in this category
-- Name: Name of the option (supports text codes or EVAL: code)
-- HelpDesc: Help text shown when option is highlighted
-- Symbol: Unique symbol identifier for this option
-- DefaultValue: Default value for this option. For on/off: "true" or "false". For volumes: "100". Only applies to new games!
-- MetaSwitchId: Game switch to sync with this option (0 = none)
-- MetaVariableId: Game variable to sync with this option (0 = none)
-- ShowHide: JavaScript code to determine if option is visible
-- Enable: JavaScript code to determine if option is enabled
-- Ext: JavaScript code for extension value
-- MakeCommandCode: JavaScript code to add the command to the list
-- DrawItemCode: JavaScript code to draw the option. See help for full default code.
-- Additional parameters are documented in the plugin header/help text.
 
 ## Installation
 
@@ -53,6 +38,8 @@ This plugin expands the Options Menu into a more elegant looking menu with categ
 4. Configure any plugin parameters or commands listed below.
 
 ## Full Plugin Help
+
+### PSYCHRONIC_MegaOptionsMZ.js
 
 ### Introduction
 
@@ -287,80 +274,6 @@ this.changeVolume(symbol, false, false);
 
 Simply copy and paste the code from the examples above into your plugin
 parameters. Click "Edit" on each code field and paste - it's that simple!
-
-@param ---Categories---
-@default
-
-@param AllCategoryName
-@text All Category Name
-@desc Display name for the "All" category (supports text codes like \i[x])
-@type text
-@default All
-
-@param ExitCategoryName
-@text Exit Category Name
-@desc Display name for the "Exit" category (supports text codes like \i[x])
-@type text
-@default Exit
-
-@param OptionCategories
-@text Option Categories
-@desc Configure categories for organizing options. Use the + button to add categories and options.
-@type struct<OptionCategory>[]
-@default []
-
-@param ---Windows---
-@default
-
-@param CategoryWindowX
-@text Category Window X
-@desc X position of the category window
-@type number
-@default 0
-
-@param CategoryWindowY
-@text Category Window Y
-@desc Y position of the category window
-@type number
-@default 0
-
-@param CategoryWindowWidth
-@text Category Window Width
-@desc Width of the category window (0 = auto)
-@type number
-@default 240
-
-@param OptionsWindowX
-@text Options Window X
-@desc X position of the options window (0 = auto)
-@type number
-@default 0
-
-@param OptionsWindowY
-@text Options Window Y
-@desc Y position of the options window (0 = auto)
-@type number
-@default 0
-
-@param OptionsWindowWidth
-@text Options Window Width
-@desc Width of the options window (0 = auto)
-@type number
-@default 0
-
-@param StatusWidth
-@text Status Width
-@desc Width of the status column in options window
-@type number
-@default 120
-
-@param VolumeOffset
-@text Volume Increment
-@desc Amount volume changes per button press (1=1%, 5=5%, 10=10%, 20=20%)
-@type number
-@min 1
-@max 100
-@default 5
 
 ## Source
 
